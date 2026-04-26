@@ -14,6 +14,14 @@ export default function Contact() {
   return (
     <section id="contact" className="relative overflow-hidden py-24">
       <div className="absolute inset-0 -z-10 bg-section-dark" />
+      <div className="absolute inset-0 -z-10">
+        <img
+          src="https://images.unsplash.com/photo-1473773508845-188df298d2d1?auto=format&fit=crop&w=2400&q=80"
+          alt=""
+          className="h-full w-full object-cover opacity-15"
+        />
+        <div className="absolute inset-0 bg-gradient-to-b from-navy-950/85 via-navy-950/90 to-navy-950" />
+      </div>
       <div className="glow-orb left-10 top-10 h-72 w-72 bg-cyan-accent/30" />
       <div className="glow-orb right-0 bottom-0 h-96 w-96 bg-brand-deep/40" />
 

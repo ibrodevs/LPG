@@ -22,6 +22,14 @@ const stats = [
 export default function Problem() {
   return (
     <section id="problem" className="relative overflow-hidden bg-section-blue py-24">
+      <div className="absolute inset-0 -z-10">
+        <img
+          src="https://images.unsplash.com/photo-1518709268805-4e9042af2176?auto=format&fit=crop&w=2400&q=80"
+          alt=""
+          className="h-full w-full object-cover opacity-20"
+        />
+        <div className="absolute inset-0 bg-gradient-to-b from-brand-deep/85 via-brand-deep/75 to-brand-deep/95" />
+      </div>
       <div className="absolute inset-0 grain opacity-30" />
       <div className="glow-orb -top-32 -left-20 h-96 w-96 bg-white/10" />
       <div className="glow-orb -bottom-32 -right-20 h-96 w-96 bg-cyan-accent/30" />

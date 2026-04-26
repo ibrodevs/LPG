@@ -6,7 +6,7 @@ export default function Solution() {
     <section id="solution" className="relative overflow-hidden py-24">
       <div className="absolute inset-0 -z-10">
         <img
-          src="https://images.unsplash.com/photo-1581094288338-2314dddb7ece?auto=format&fit=crop&w=2400&q=80"
+          src="https://images.unsplash.com/photo-1605000797499-95a51c5269ae?auto=format&fit=crop&w=2400&q=80"
           alt=""
           className="h-full w-full object-cover opacity-30"
         />

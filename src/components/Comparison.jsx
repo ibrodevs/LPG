@@ -65,8 +65,16 @@ const Cell = ({ value, highlight }) => (
 
 export default function Comparison() {
   return (
-    <section className="relative bg-section-dark py-24">
-      <div className="container-x">
+    <section className="relative overflow-hidden bg-section-dark py-24">
+      <div className="absolute inset-0 -z-10">
+        <img
+          src="https://images.unsplash.com/photo-1605000797499-95a51c5269ae?auto=format&fit=crop&w=2400&q=80"
+          alt=""
+          className="h-full w-full object-cover opacity-10"
+        />
+        <div className="absolute inset-0 bg-gradient-to-b from-navy-950 via-navy-950/95 to-navy-950" />
+      </div>
+      <div className="container-x relative">
         <div className="max-w-3xl">
           <span className="pill mb-5">Почему LPG</span>
           <h2 className="h-display text-4xl sm:text-5xl font-bold text-white">

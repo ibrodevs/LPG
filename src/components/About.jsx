@@ -75,7 +75,7 @@ export default function About() {
         >
           <div className="overflow-hidden rounded-3xl border border-white/10">
             <img
-              src="https://images.unsplash.com/photo-1581094288338-2314dddb7ece?auto=format&fit=crop&w=1600&q=80"
+              src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=1600&q=80"
               alt="Инфраструктура LPG"
               className="h-[420px] w-full object-cover"
             />

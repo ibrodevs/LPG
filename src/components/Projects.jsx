@@ -14,7 +14,7 @@ const projects = [
     tags: ["ЖК", "Модульная", "Газгольдер 20 м³"],
   },
   {
-    img: "https://images.unsplash.com/photo-1581094288338-2314dddb7ece?auto=format&fit=crop&w=1600&q=80",
+    img: "https://images.unsplash.com/photo-1518709268805-4e9042af2176?auto=format&fit=crop&w=1600&q=80",
     title: "Промышленный объект",
     location: "Чуйская область",
     power: "5,8 МВт",

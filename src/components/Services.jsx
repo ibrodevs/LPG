@@ -65,8 +65,16 @@ function ServiceCard({ s, i }) {
 
 export default function Services() {
   return (
-    <section id="services" className="relative bg-section-dark py-24">
-      <div className="container-x">
+    <section id="services" className="relative overflow-hidden bg-section-dark py-24">
+      <div className="absolute inset-0 -z-10">
+        <img
+          src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=2400&q=80"
+          alt=""
+          className="h-full w-full object-cover opacity-15"
+        />
+        <div className="absolute inset-0 bg-gradient-to-b from-navy-950 via-navy-950/90 to-navy-950" />
+      </div>
+      <div className="container-x relative">
         <div className="max-w-3xl">
           <span className="pill mb-5">Наши решения</span>
           <h2 className="h-display text-4xl sm:text-5xl font-bold text-white">
